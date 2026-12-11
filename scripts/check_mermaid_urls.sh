@@ -20,7 +20,7 @@ fi
 
 cd docs || exit 42
 
-urls=$(egrep -R "click .*http" --include=*.md | egrep -o "click [a-z][a-z_]* \"http[A-Za-z0-9_:\\./\\-]+" | cut -d " " -f 3 | cut -c2- )
+urls=$(egrep -R "click " --include=*.md | egrep -o "click [a-z][a-z_]* \"[A-Za-z0-9_:\\./\\-]+" | cut -d " " -f 3 | cut -c2- )
 for url in ${urls}; do
   echo "URL: ${url}"
   if wget -q --method=HEAD ${url}; then
