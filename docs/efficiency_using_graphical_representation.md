@@ -6,7 +6,7 @@ There are multiple tools for
 This page is about using your HPC resources efficiently
 using graphical representation of the resources used for each job run
 via Slurm, such as
-[done by C3SE](https://www.c3se.chalmers.se/documentation/submitting_jobs/monitoring/).
+one day was done by C3SE.
 
 Here is the general strategy to effectively use your HPC resources:
 
