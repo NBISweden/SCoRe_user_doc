@@ -1,10 +1,10 @@
 #!/bin/bash
 #
-# Deploys the MkDocs website locally.
+# Serves the Zensical website locally.
 #
 # Usage:
 #
-#   ./scripts/deploy_mkdocs_website_locally.sh
+#   ./scripts/deploy_website_locally.sh
 
 if [[ "$PWD" =~ scripts$ ]]; then
     echo "FATAL ERROR."
@@ -13,17 +13,17 @@ if [[ "$PWD" =~ scripts$ ]]; then
     echo " "
     echo "Tip: like this"
     echo " "
-    echo "  ./scripts/deploy_mkdocs_website_locally.sh"
+    echo "  ./scripts/deploy_website_locally.sh"
     echo " "
     exit 42
 fi
 
 # Install notes
 #
-# pip install mkdocs-material --break-system-packages
+# pip install zensical --break-system-packages
 #
 # or (untested):
 #
 # pip install -r requirements.txt --break-system-packages
 
-mkdocs serve
+zensical serve
