@@ -32,6 +32,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check for URLs in Mermaid scripts
+        run: ./scripts/check_mermaid_urls.sh
+
       # The link checker will only work if mlc_config.json is a valid JSON
       - name: Validate JSON
         uses: docker://orrosenblatt/validate-json-action:latest
@@ -45,7 +48,6 @@ jobs:
       # add it to mlc_config.json
       - name: Internal links must checked, do not allow '400' in the 'aliveStatusCodes' of mlc_config.json
         run: if [[ $(grep --regexp "[^0-9]400[^0-9]" mlc_config.json | wc --lines) == "1" ]]; then echo "FOUND"; exit 42; fi
-
 
       # For an indented block, a link to a broken image is ignored, as the link checker assumes it to be code.
       # In our case, it is not: for us, it is usually an admonition (i.e. a 'question' or 'info' block)
@@ -66,4 +68,3 @@ jobs:
           config-file: 'mlc_config.json'
           use-quiet-mode: 'yes'
           use-verbose-mode: 'no'
-
