@@ -5,6 +5,8 @@ site_name = "SCoRe user documentation"
 site_url = "https://docs.score.nbis.se/"
 repo_url = "https://github.com/NBISweden/SCoRe_user_doc"
 edit_uri = "blob/main/docs/"
+extra_css = ["stylesheets/table_filter.css"]
+extra_javascript = ["javascripts/table_filter.js"]
 
 nav = [
   { "Start" = "index.md" },

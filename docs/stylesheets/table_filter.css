@@ -1,0 +1,33 @@
+/* Filter bar above the courses table, see docs/javascripts/table_filter.js */
+.md-typeset .table-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin: 1em 0 0.5em;
+  font-size: 0.7rem;
+}
+
+.md-typeset .table-filter input[type="search"],
+.md-typeset .table-filter input[type="date"],
+.md-typeset .table-filter select,
+.md-typeset .table-filter button {
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.2rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font: inherit;
+}
+
+.md-typeset .table-filter input[type="search"] {
+  min-width: 14rem;
+}
+
+.md-typeset .table-filter button {
+  cursor: pointer;
+}
+
+.md-typeset .table-filter__count {
+  color: var(--md-default-fg-color--light);
+}
