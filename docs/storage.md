@@ -11,6 +11,8 @@ and write a data management plan.
 Further things to consider include things like keeping a backup,
 versioning, etc, but the flowchart below can be a useful start.
 We will happily discuss your needs and help you find something suitable.
+<!-- DO NOT EDIT THIS COMPUTER GENERATED FILE. EDIT 'docs/storage_1.md' INSTEAD -->
+<!-- markdownlint-disable MD013 --><!-- Mermaid diagrams cannot be split up over lines, hence will break 80 characters per line -->
 
 ```mermaid
 flowchart TD
@@ -91,6 +93,8 @@ flowchart TD
   end
 
 ```
+<!-- DO NOT EDIT THIS COMPUTER GENERATED FILE. EDIT 'docs/storage_1.md' INSTEAD -->
+<!-- markdownlint-enable MD013 -->
 <!-- DO NOT EDIT THIS COMPUTER GENERATED FILE. EDIT 'docs/storage_1.md' INSTEAD -->
 ???- question "Why is this a useful resource?"
 
