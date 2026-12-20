@@ -12,6 +12,8 @@ Further things to consider include things like keeping a backup,
 versioning, etc, but the flowchart below can be a useful start.
 We will happily discuss your needs and help you find something suitable.
 
+<!-- markdownlint-disable MD013 --><!-- Mermaid diagrams cannot be split up over lines, hence will break 80 characters per line -->
+
 ```mermaid
 flowchart TD
 
@@ -91,6 +93,8 @@ flowchart TD
   end
 
 ```
+
+<!-- markdownlint-enable MD013 -->
 
 ???- question "Why is this a useful resource?"
 
