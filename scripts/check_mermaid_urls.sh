@@ -23,10 +23,12 @@ cd docs || exit 42
 urls=$(egrep -R "click " --include=*.md | egrep -o "click [a-z][a-z_]* \"[A-Za-z0-9_:\\./\\-]+" | cut -d " " -f 3 | cut -c2- )
 for url in ${urls}; do
   echo "URL: ${url}"
-  if wget -q --method=HEAD ${url}; then
-    echo "OK: URL exists: ${url}"
-   else
-    echo "ERROR: URL does not exist: ${url}"
+  status=$(curl --silent --location --output /dev/null --max-time 30 --retry 3 --retry-all-errors --write-out '%{http_code}' "${url}")
+  # Same status codes as in mlc_config.json, except 0 (i.e. no response)
+  if [[ "${status}" =~ ^(200|403|418|429|503)$ ]]; then
+    echo "OK: URL exists: ${url} (status ${status})"
+  else
+    echo "ERROR: URL check failed: ${url} (status ${status})"
     error_code=42
   fi
 done
